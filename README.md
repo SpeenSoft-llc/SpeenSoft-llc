@@ -68,15 +68,15 @@ without rebuilding everything from scratch.
 ## 💻 Our software portfolio
 
 <!-- SPEENSOFT-PORTFOLIO:START -->
-| Product | Description | Status |
-|---|---|---|
-| **Zenis 2.0** | Intelligent CMS | Active development |
-| **SpeenSoft Licensing** | Software licensing platform | Operational |
-| **SpeenSoft Notify** | Development automation and project management | v1.4.1 testing |
-| **SpeenSoft DevOps MCP** | AI-powered development tools | v1.0.0 prepared |
-| **Citcon Gateway Reloaded** | WooCommerce payment integration | v1.10.1 |
-| **TailoredPay WooCommerce** | Integrated payment gateway | v2.0.0 prepared |
-| **Book Audio Bot** | AI audio and transcription | Active development |
+| Product | Description | Status | Version | Release channel | Announcement |
+| --- | --- | --- | --- | --- | --- |
+| Zenis 2\.0 | Intelligent CMS | Active development | — | — | — |
+| SpeenSoft Licensing | Software licensing platform | Operational | 0\.3\.0 | prepared package | — |
+| SpeenSoft Notify | Development automation and project management | Release candidate | 1\.4\.1\-rc1 | release candidate | — |
+| SpeenSoft DevOps MCP | AI\-powered development tools | Prepared | 1\.0\.0 | — | — |
+| Citcon Gateway Reloaded | WooCommerce payment integration | Prepared | 1\.10\.1 | prepared package | — |
+| TailoredPay WooCommerce | Integrated payment gateway | Prepared | 2\.0\.0 | prepared package | — |
+| Book Audio Bot | AI audio and transcription | Active development | — | — | — |
 <!-- SPEENSOFT-PORTFOLIO:END -->
 
 ---
