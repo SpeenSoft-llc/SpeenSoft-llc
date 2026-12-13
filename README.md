@@ -67,6 +67,7 @@ without rebuilding everything from scratch.
 
 ## 💻 Our software portfolio
 
+<!-- SPEENSOFT-PORTFOLIO:START -->
 | Product | Description | Status |
 |---|---|---|
 | **Zenis 2.0** | Intelligent CMS | Active development |
@@ -76,6 +77,7 @@ without rebuilding everything from scratch.
 | **Citcon Gateway Reloaded** | WooCommerce payment integration | v1.10.1 |
 | **TailoredPay WooCommerce** | Integrated payment gateway | v2.0.0 prepared |
 | **Book Audio Bot** | AI audio and transcription | Active development |
+<!-- SPEENSOFT-PORTFOLIO:END -->
 
 ---
 
