@@ -72,7 +72,7 @@ without rebuilding everything from scratch.
 | --- | --- | --- | --- | --- | --- |
 | Zenis 2\.0 | Intelligent CMS | Active development | — | — | — |
 | SpeenSoft Licensing | Software licensing platform | Operational | 0\.3\.0 | prepared package | — |
-| SpeenSoft Notify | Development automation and project management | Release candidate | 1\.4\.1\-rc1 | release candidate | — |
+| SpeenSoft Notify | Development automation and project management | Release candidate | 1\.4\.1\-rc2 | release candidate | — |
 | SpeenSoft DevOps MCP | AI\-powered development tools | Prepared | 1\.0\.0 | — | — |
 | Citcon Gateway Reloaded | WooCommerce payment integration | Prepared | 1\.10\.1 | prepared package | — |
 | TailoredPay WooCommerce | Integrated payment gateway | Prepared | 2\.0\.0 | prepared package | — |
